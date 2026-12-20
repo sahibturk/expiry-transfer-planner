@@ -1,0 +1,22 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock transfer review</title>
+<style>
+body{margin:6vh auto;padding:0 5%;max-width:1060px;background:#f7f6f0;color:#173a38;font:16px system-ui}
+h1{font:clamp(32px,5vw,56px) Georgia;margin:25px 0 10px}a{color:inherit}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:2px;margin:32px 0}
+article{padding:22px;background:#123f3a;color:#d4eee6}strong{display:block;color:#f8dc8c;font-size:32px}
+div{overflow:auto}table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+td,th{padding:14px;text-align:left;border-bottom:1px solid #ddd;white-space:nowrap}
+td:first-child{font-weight:700}th{background:#e2eae4}tr:hover{background:#fff7da}
+input{padding:12px;border:1px solid #9aa;margin-bottom:16px}
+</style>
+<a href="review.csv" download>Download CSV ↓</a><h1>Stock transfer review</h1>2026-07-01 / transit 1d / buffer 1d / freight 200 paise
+<section><article>Move units<strong>70</strong></article><article>Short units<strong>45</strong></article><article>Net value proxy (INR)<strong>1,610.00</strong></article></section><input type="search" aria-label="Filter rows" placeholder="Filter rows…">
+<div><table><thead><tr><th>Decision</th><th>Lot</th><th>Order</th><th>From</th><th>To</th><th>SKU</th><th>Units</th><th>Net paise</th></tr></thead><tbody><tr><td>Local</td><td>L04</td><td>A3</td><td>Delhi</td><td>Delhi</td><td>MILK</td><td>20</td><td>0</td></tr><tr><td>Local</td><td>L03</td><td>A1</td><td>Delhi</td><td>Delhi</td><td>YOG</td><td>10</td><td>0</td></tr><tr><td>Local</td><td>L01</td><td>A2</td><td>Noida</td><td>Noida</td><td>YOG</td><td>40</td><td>0</td></tr><tr><td>Move</td><td>L01</td><td>A1</td><td>Noida</td><td>Delhi</td><td>YOG</td><td>50</td><td>115000</td></tr><tr><td>Move</td><td>L02</td><td>A1</td><td>Noida</td><td>Delhi</td><td>YOG</td><td>20</td><td>46000</td></tr><tr><td>Expired</td><td>L05</td><td></td><td>Noida</td><td></td><td>MILK</td><td>12</td><td>0</td></tr><tr><td>Unallocated</td><td>L04</td><td></td><td>Delhi</td><td></td><td>MILK</td><td>30</td><td>0</td></tr><tr><td>Unallocated</td><td>L06</td><td></td><td>Delhi</td><td></td><td>CURD</td><td>40</td><td>0</td></tr><tr><td>Unallocated</td><td>L02</td><td></td><td>Noida</td><td></td><td>YOG</td><td>25</td><td>0</td></tr><tr><td>Short</td><td></td><td>A4</td><td></td><td>Noida</td><td>MILK</td><td>30</td><td>0</td></tr><tr><td>Short</td><td></td><td>A5</td><td></td><td>Noida</td><td>CURD</td><td>15</td><td>0</td></tr></tbody></table></div>
+<p>Totals cover all rows.</p><script>
+document.querySelector('input').oninput = e => {
+  for (const row of document.querySelectorAll('tbody tr'))
+    row.hidden = !row.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase())
+}
+</script></html>

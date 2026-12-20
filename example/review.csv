@@ -1,0 +1,12 @@
+﻿Decision,Lot,Order,From,To,SKU,Units,Net paise
+Local,L04,A3,Delhi,Delhi,MILK,20,0
+Local,L03,A1,Delhi,Delhi,YOG,10,0
+Local,L01,A2,Noida,Noida,YOG,40,0
+Move,L01,A1,Noida,Delhi,YOG,50,115000
+Move,L02,A1,Noida,Delhi,YOG,20,46000
+Expired,L05,,Noida,,MILK,12,0
+Unallocated,L04,,Delhi,,MILK,30,0
+Unallocated,L06,,Delhi,,CURD,40,0
+Unallocated,L02,,Noida,,YOG,25,0
+Short,,A4,,Noida,MILK,30,0
+Short,,A5,,Noida,CURD,15,0
